@@ -8,3 +8,8 @@ name = "589 RECORDZ"
 code = "REC"
 issuer = "rpBCLAgEi6eUj13DYkFLuFBubRbQxxGHV3"
 display_decimals = 6
+icon = "https://github.io"
+
+[METADATA]
+description = "A music token."
+

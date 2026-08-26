@@ -1,0 +1,10 @@
+[[ACCOUNTS]]
+address = "rpBCLAgEi6eUj13DYkFLuFBubRbQxxGHV3"
+
+[[PRINCIPALS]]
+name = "589 RECORDZ"
+
+[[CURRENCIES]]
+code = "REC"
+issuer = "rpBCLAgEi6eUj13DYkFLuFBubRbQxxGHV3"
+display_decimals = 6
